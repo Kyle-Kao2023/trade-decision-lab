@@ -1,4 +1,4 @@
-# P1 Overdrive-NS
+# Trade Decision Lab
 
 A Python research prototype for two trading decisions: when to reject an entry and when to reduce an open position. The project separates market checks, forecast inputs and execution rules so each decision can be inspected independently.
 
